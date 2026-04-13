@@ -5,13 +5,16 @@ import yaml
 
 logger = logging.getLogger(__name__)
 
-QA_CONFIG_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "config", "qa_answers.yaml")
+_CONFIG_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "config")
+QA_CONFIG_PATH = os.path.join(_CONFIG_DIR, "qa_answers.yaml")
+QA_CONFIG_EXAMPLE_PATH = os.path.join(_CONFIG_DIR, "qa_answers.example.yaml")
 RESUME_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "data", "resume.txt")
 
 
 def _load_qa_config() -> dict:
-    if os.path.exists(QA_CONFIG_PATH):
-        with open(QA_CONFIG_PATH, "r") as f:
+    path = QA_CONFIG_PATH if os.path.exists(QA_CONFIG_PATH) else QA_CONFIG_EXAMPLE_PATH
+    if os.path.exists(path):
+        with open(path, "r") as f:
             return yaml.safe_load(f) or {}
     return {}
 

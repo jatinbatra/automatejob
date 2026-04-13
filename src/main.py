@@ -62,8 +62,11 @@ def load_config() -> dict:
 
     for filename in ["settings.yaml", "companies.yaml", "qa_answers.yaml"]:
         path = os.path.join(config_dir, filename)
-        if os.path.exists(path):
-            with open(path, "r") as f:
+        example_path = os.path.join(config_dir, filename.replace(".yaml", ".example.yaml"))
+        # Use real config if exists, otherwise fall back to .example template
+        chosen = path if os.path.exists(path) else example_path
+        if os.path.exists(chosen):
+            with open(chosen, "r") as f:
                 data = yaml.safe_load(f) or {}
                 config.update(data)
 

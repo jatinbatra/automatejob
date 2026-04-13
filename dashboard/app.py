@@ -24,10 +24,12 @@ st.set_page_config(page_title="AutomateJob", page_icon="🎯", layout="wide")
 
 CONFIG_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "config")
 SETTINGS_PATH = os.path.join(CONFIG_DIR, "settings.yaml")
+SETTINGS_EXAMPLE_PATH = os.path.join(CONFIG_DIR, "settings.example.yaml")
 
 
 def load_settings():
-    with open(SETTINGS_PATH, "r") as f:
+    path = SETTINGS_PATH if os.path.exists(SETTINGS_PATH) else SETTINGS_EXAMPLE_PATH
+    with open(path, "r") as f:
         return yaml.safe_load(f) or {}
 
 

@@ -23,11 +23,16 @@ playwright install chromium
 
 ### 2. Configure
 
-Copy `.env.example` to `.env` and add your API keys:
+Copy all `.example` files to their real names and fill in your private data:
 
 ```bash
 cp .env.example .env
+cp config/settings.example.yaml config/settings.yaml
+cp config/companies.example.yaml config/companies.yaml
+cp config/qa_answers.example.yaml config/qa_answers.yaml
 ```
+
+The real config files (`settings.yaml`, `companies.yaml`, `qa_answers.yaml`) are **gitignored** — your personal data never gets pushed to GitHub. Only the `.example` templates are tracked in git.
 
 Get free API keys:
 - **Groq**: https://console.groq.com (free tier, no credit card)

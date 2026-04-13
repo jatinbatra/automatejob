@@ -1,10 +1,20 @@
+# Secrets
 .env
+
+# Personal config (use .example files as templates)
+config/settings.yaml
+config/companies.yaml
+config/qa_answers.yaml
+
+# Personal documents
+data/
 *.db
-data/resume.pdf
-data/resume.txt
-data/cover_letter_template.txt
+
+# Python
 __pycache__/
 *.pyc
+
+# Automation
 .playwright/
 cookies/
 *.log
