@@ -1,0 +1,11 @@
+.env
+*.db
+data/resume.pdf
+data/resume.txt
+data/cover_letter_template.txt
+__pycache__/
+*.pyc
+.playwright/
+cookies/
+*.log
+.streamlit/

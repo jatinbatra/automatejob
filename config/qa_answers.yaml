@@ -1,0 +1,47 @@
+# Pre-filled answers to common screening questions
+# These take priority over AI-generated answers for consistency and accuracy
+
+work_authorization:
+  "Are you legally authorized to work in the United States?": "Yes"
+  "Are you authorized to work in the US?": "Yes"
+  "Will you now or in the future require sponsorship for employment visa status?": "Yes"
+  "Do you now or will you in the future require visa sponsorship?": "Yes"
+  "Do you require visa sponsorship to work in the US?": "Yes"
+  "Will you require sponsorship for a US employment visa (e.g. H-1B)?": "Yes"
+  "Are you currently authorized to work in the United States for any employer?": "Yes"
+  "What is your current work authorization status?": "F1 STEM OPT (valid work authorization, eligible for H1B sponsorship)"
+
+relocation:
+  "Are you willing to relocate?": "Yes"
+  "Are you open to relocation?": "Yes"
+
+availability:
+  "What is your earliest start date?": "2 weeks from offer acceptance"
+  "When can you start?": "2 weeks from offer acceptance"
+  "Are you available to start immediately?": "Available within 2 weeks of offer acceptance"
+
+salary:
+  "What are your salary expectations?": "Open to discussing compensation that aligns with the role and market rate"
+  "What is your desired salary?": "Open to discussing compensation that aligns with the role and market rate"
+  "What is your expected compensation?": "Open to discussing compensation that aligns with the role and market rate"
+
+general:
+  "How did you hear about this role?": "Online job board"
+  "How did you hear about us?": "Online job board"
+  "Have you previously applied to this company?": "No"
+  "Are you currently employed?": "Yes"
+  "Do you have a non-compete agreement?": "No"
+
+# Fuzzy matching keywords for questions not listed above
+# If a screening question contains these keywords, use the corresponding answer
+keyword_matches:
+  "authorized": "Yes"
+  "sponsorship": "Yes"
+  "visa": "Yes"
+  "relocat": "Yes"
+  "salary": "Open to discussing compensation that aligns with the role and market rate"
+  "compensation": "Open to discussing compensation that aligns with the role and market rate"
+  "start date": "2 weeks from offer acceptance"
+  "hear about": "Online job board"
+  "non-compete": "No"
+  "non compete": "No"

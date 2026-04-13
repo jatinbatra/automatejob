@@ -1,0 +1,39 @@
+# Company board IDs for Greenhouse and Lever ATS
+# Format: company_name: board_id
+# Find board IDs at: https://api.greenhouse.io/v1/boards/{board_id}/jobs
+
+greenhouse:
+  # Big Tech
+  stripe: "stripe"
+  airbnb: "airbnb"
+  notion: "notion"
+  figma: "figma"
+  databricks: "databricks"
+  netflix: "netflix"
+  lyft: "lyft"
+  coinbase: "coinbase"
+  anthropic: "anthropic"
+  openai: "openai"
+  meta: "meta"
+
+  # Climate Tech (add more as discovered)
+  watershed: "watershed"
+  arcadia: "arcadia"
+
+lever:
+  # Big Tech
+  netflix: "netflix"
+  figma: "figma"
+
+  # Climate Tech
+  # Add companies as discovered from Climatebase/ClimateTechList
+
+# Direct career page URLs (for companies not on Greenhouse/Lever)
+career_pages:
+  google: "https://careers.google.com/jobs/results/?q=product%20manager"
+  microsoft: "https://careers.microsoft.com/professionals/us/en/search-results?keywords=product%20manager"
+  amazon: "https://www.amazon.jobs/en/search?base_query=product+manager"
+  apple: "https://jobs.apple.com/en-us/search?search=product%20manager"
+  salesforce: "https://careers.salesforce.com/en/jobs/?search=product+manager"
+  adobe: "https://careers.adobe.com/us/en/search-results?keywords=product%20manager"
+  uber: "https://www.uber.com/us/en/careers/list/?query=product%20manager"

@@ -1,0 +1,52 @@
+profile:
+  first_name: ""
+  last_name: ""
+  email: ""
+  phone: ""
+  location: ""
+  linkedin_url: ""
+  portfolio_url: ""
+  visa_status: "F1 STEM OPT"
+  requires_sponsorship: true
+  authorized_to_work_us: true
+
+target_roles:
+  include:
+    - "product manager"
+    - "senior product manager"
+    - "associate product manager"
+    - "technical product manager"
+    - "product lead"
+    - "group product manager"
+    - "apm"
+  exclude:
+    - "product marketing"
+    - "product designer"
+    - "product analyst"
+
+preferences:
+  remote_only: false
+  locations:
+    - "San Francisco, CA"
+    - "New York, NY"
+    - "Seattle, WA"
+    - "Remote"
+  min_experience_years: 0
+  max_experience_years: 10
+
+automation:
+  poll_interval_minutes: 15
+  max_applications_per_day: 50
+  platforms:
+    greenhouse: true
+    lever: true
+    linkedin: true
+    climatebase: true
+    climatetechlist: true
+  linkedin_easy_apply_only: true
+
+llm:
+  primary: "groq"
+  fallback: "openrouter"
+  groq_model: "llama-3.3-70b-versatile"
+  openrouter_model: "openrouter/free"
